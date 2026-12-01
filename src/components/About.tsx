@@ -19,7 +19,7 @@ export default function About() {
           <div className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-start lg:sticky lg:top-28 lg:block">
             <div className="relative aspect-[4/5] overflow-hidden rounded-3xl bg-ink">
               <Image
-                src="/krishna-dabhi.png"
+                src="/krishna-dabhi-portrait.png"
                 alt="Portrait of Krishna Dabhi"
                 fill
                 sizes="(min-width: 1024px) 420px, (min-width: 768px) 45vw, 100vw"
