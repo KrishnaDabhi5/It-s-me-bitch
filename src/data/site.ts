@@ -2,7 +2,8 @@ export const site = {
   name: "Krishna Dabhi",
   role: "Business Development Partner for Upwork & LinkedIn",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://krishnadabhi.vercel.app",
-  email: "krishnadabhi59@gmail.com",
+  // Set NEXT_PUBLIC_CONTACT_EMAIL in Vercel (or .env.local). When empty, the email card is hidden.
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "",
   whatsappDisplay: "+91 72010 88193",
   whatsappNumber: "917201088193",
   linkedin: "https://www.linkedin.com/in/krishna-dabhi-b35259251/",

@@ -36,6 +36,11 @@ export default function Contact() {
       message: String(data.get("message") ?? ""),
     };
 
+    if (!site.web3formsKey && !site.email) {
+      setStatus("error");
+      return;
+    }
+
     if (!site.web3formsKey) {
       const body = `Name: ${payload.name}\nEmail: ${payload.email}\nI am a: ${payload.who}\nInterested in: ${payload.service}\n\n${payload.message}`;
       window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(
@@ -79,7 +84,7 @@ export default function Contact() {
           <Reveal delay={0.05} className="mt-8 space-y-3">
             {[
               { icon: CalendarCheck, label: "Book a call", value: "Free 30-minute intro call", href: site.calendly, ext: true },
-              { icon: Mail, label: "Email", value: site.email, href: `mailto:${site.email}` },
+              ...(site.email ? [{ icon: Mail, label: "Email", value: site.email, href: `mailto:${site.email}` }] : []),
               { icon: MessageCircle, label: "WhatsApp", value: site.whatsappDisplay, href: whatsappLink(), ext: true },
               { icon: Linkedin, label: "LinkedIn", value: "Krishna Dabhi", href: site.linkedin, ext: true },
             ].map(({ icon: Icon, label, value, href, ext }) => (
@@ -168,7 +173,7 @@ export default function Contact() {
               )}
               {status === "error" && (
                 <p className="flex items-center gap-2 text-red-700">
-                  <AlertCircle className="h-4 w-4" aria-hidden /> Something went wrong. Please email {site.email} or use WhatsApp.
+                  <AlertCircle className="h-4 w-4" aria-hidden /> Something went wrong. Please use WhatsApp, LinkedIn or the booking link instead.
                 </p>
               )}
             </div>

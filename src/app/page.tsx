@@ -22,7 +22,7 @@ const jsonLd = {
       name: site.name,
       url: site.url,
       jobTitle: "Business Development Partner for Upwork and LinkedIn",
-      email: site.email,
+      ...(site.email ? { email: site.email } : {}),
       sameAs: [site.linkedin],
       address: { "@type": "PostalAddress", addressLocality: "Surat", addressCountry: "IN" },
     },
