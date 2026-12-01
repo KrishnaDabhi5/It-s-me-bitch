@@ -25,26 +25,10 @@ export const nav = [
 ];
 
 export const metrics = [
-  {
-    value: "8",
-    label: "Freelancer profiles managed",
-    note: "Handled at SparkBeta Tech as a Business Development Executive: bidding, client communication and deal conversion.",
-  },
-  {
-    value: "~10",
-    label: "Proposals per hour, working pace",
-    note: "My pace when shortlisting and sending researched proposals. It is capacity, not a promise of results.",
-  },
-  {
-    value: "~40%",
-    label: "Estimated bid-view rate",
-    note: "Self-tracked estimate. I verify it against your own Upwork dashboard, and a view is not a reply or a win.",
-  },
-  {
-    value: "2",
-    label: "Independent Upwork clients",
-    note: "Active clients I now work with directly, alongside my earlier agency-side experience.",
-  },
+  { value: "8", label: "Freelancer profiles managed", note: "Bidding and deal conversion at SparkBeta Tech." },
+  { value: "~10", label: "Researched proposals per hour", note: "My working pace. Capacity, not a promise." },
+  { value: "~40%", label: "Estimated bid-view rate", note: "Self-tracked. A view is not a reply or a win." },
+  { value: "2", label: "Independent Upwork clients", note: "Clients I now work with directly." },
 ];
 
 export const comparison = [
@@ -72,6 +56,11 @@ export const comparison = [
     topic: "Relationship",
     typical: "Task-based",
     me: "A partner invested in your pipeline and your reputation",
+  },
+  {
+    topic: "Use of AI",
+    typical: "None, or copy-pasted AI text",
+    me: "AI-powered research and tracking, with every message written and checked by me",
   },
 ];
 
@@ -108,6 +97,33 @@ export const strengths = [
   },
 ];
 
+export const aiEdge = {
+  credential: "B.Tech in Artificial Intelligence & Data Science, SCET Surat",
+  points: [
+    {
+      icon: "zap",
+      title: "AI-powered speed",
+      text: "I use AI to research jobs, prospects and competitors in minutes, so more of my time goes into the proposal itself.",
+    },
+    {
+      icon: "cpu",
+      title: "I know how the algorithms work",
+      text: "As an AI engineer I understand how search and recommendation systems rank profiles and posts, and I optimise for them.",
+    },
+    {
+      icon: "sparkles",
+      title: "AI strategy for your business",
+      text: "Beyond bidding, I can show you where AI saves time in your own workflow, from client research to reporting.",
+    },
+    {
+      icon: "languages",
+      title: "IELTS-trained English",
+      text: "Polished written and spoken English, so international clients get clear, confident communication every time.",
+    },
+  ],
+  note: "AI speeds up the work. It never replaces judgment: every message is written and checked by me.",
+};
+
 export type ServiceData = {
   id: string;
   eyebrow: string;
@@ -115,9 +131,6 @@ export type ServiceData = {
   intro: string;
   provides: string[];
   whoNeedsIt: string[];
-  problems: string[];
-  workflow: string[];
-  deliverables: string[];
   cta: string;
   ctaMessage: string;
 };
@@ -127,117 +140,50 @@ export const services: ServiceData[] = [
     id: "upwork",
     eyebrow: "Service 01",
     title: "Upwork Bidding & Account Management",
-    intro:
-      "I find the right opportunities, write proposals that fit each client, handle the conversation and help you close. You focus on delivery.",
+    intro: "I find the right jobs, write proposals that fit each client, handle the conversation and help you close. You focus on delivery.",
     provides: [
-      "Daily job research and opportunity shortlisting",
-      "Personalised, job-specific cover letters",
-      "Profile analysis, positioning and optimisation advice",
-      "Client chat, follow-ups and lead nurturing",
-      "Call scheduling, meetings and negotiation",
-      "Quotations, budget and timeline estimates",
-      "Lead qualification and deal closing",
-      "Bidding and account performance tracking",
+      "Daily job research and shortlisting",
+      "Personalised proposal for every job",
+      "Client chat, follow-ups and call scheduling",
+      "Quotations, negotiation and closing",
+      "Profile advice and weekly reporting",
     ],
     whoNeedsIt: [
-      "Freelancers who send proposals but get few replies",
-      "Established freelancers who want a steadier pipeline",
+      "Freelancers sending proposals but getting few replies",
       "Agencies and software companies that need a dedicated bidder",
-      "Anyone who would rather spend time delivering than hunting",
+      "Anyone who would rather deliver than hunt for work",
     ],
-    problems: [
-      "Proposals that look like everyone else's",
-      "Good leads lost because replies and follow-ups come late",
-      "Unclear positioning on the profile",
-      "No time to qualify clients or prepare quotes",
-    ],
-    workflow: [
-      "Understand your services, ideal client and rates",
-      "Review your profile and past proposals",
-      "Define job filters, budgets and proposal angles",
-      "Shortlist, write and send tailored proposals daily",
-      "Manage replies, follow-ups, calls and quotes",
-      "Report on results and refine every week",
-    ],
-    deliverables: [
-      "Targeted, personalised proposals every working day",
-      "Handled client conversations and follow-ups",
-      "Prepared quotations and call scheduling",
-      "Weekly performance report with next steps",
-      "Profile improvement recommendations",
-    ],
-    cta: "Discuss Upwork management",
+    cta: "Discuss Upwork",
     ctaMessage: "Hi Krishna, I'd like to discuss Upwork bidding and account management.",
   },
   {
     id: "linkedin",
     eyebrow: "Service 02",
     title: "LinkedIn Profile Management & Lead Generation",
-    intro:
-      "A professional presence and a steady outreach routine, so the right people find you, trust you and start a conversation. This is business development on LinkedIn, not just posting.",
+    intro: "A professional profile and a steady outreach routine, so the right people find you, trust you and start a conversation.",
     provides: [
-      "Profile optimisation: headline, About, Featured, positioning",
-      "Personal-brand direction and content planning",
-      "Post drafting, scheduling and account management",
-      "Target audience and prospect research",
-      "Relevant connection building with personalised requests",
-      "Professional outreach messaging and follow-ups",
-      "Inbound and outbound lead handling",
-      "Relationship building that leads to calls",
+      "Daily posting and personal branding",
+      "Profile optimisation (LinkedIn SEO)",
+      "20 personalised connection requests a day to CEOs, founders, CTOs, managers and HR",
+      "Comments, reactions and personal messages that start conversations",
+      "Live daily tracker you can check anytime, plus a monthly report",
     ],
     whoNeedsIt: [
       "Freelancers and consultants who want inbound enquiries",
-      "Founders and business owners building authority",
-      "Agencies looking for outbound conversations with decision-makers",
+      "Founders building authority with decision-makers",
       "Professionals whose profile undersells their experience",
     ],
-    problems: [
-      "A profile that does not explain what you do or for whom",
-      "Inconsistent posting with no clear strategy",
-      "Connection requests and messages that get ignored",
-      "Warm leads that go cold without follow-up",
-    ],
-    workflow: [
-      "Clarify your offer, audience and goals",
-      "Audit and rewrite your profile",
-      "Build a content and outreach plan",
-      "Research prospects and start personalised outreach",
-      "Handle replies, follow-ups and booking",
-      "Track what works and adjust monthly",
-    ],
-    deliverables: [
-      "Optimised profile copy, ready to publish",
-      "Monthly content plan with approved drafts",
-      "Prospect list and personalised outreach",
-      "Managed conversations and follow-ups",
-      "Monthly report on activity and conversations",
-    ],
-    cta: "Discuss LinkedIn management",
+    cta: "Discuss LinkedIn",
     ctaMessage: "Hi Krishna, I'd like to discuss LinkedIn profile management and lead generation.",
   },
 ];
 
 export const steps = [
-  {
-    title: "Discovery & requirement analysis",
-    text: "A short call to understand your services, ideal clients, rates and what a good outcome looks like, including what you have not said yet.",
-  },
-  {
-    title: "Profile & business assessment",
-    text: "I review your Upwork or LinkedIn profile, past proposals and positioning, and tell you plainly what is working and what is not.",
-  },
-  {
-    title: "Strategy development",
-    text: "We agree on targets, job filters or audience, messaging angles and how success will be measured.",
-  },
-  {
-    title: "Execution & management",
-    text: "I run the daily work: research, proposals or outreach, replies, follow-ups, calls and quotations, with you approving the important decisions.",
-  },
-  {
-    title: "Tracking & optimisation",
-    text: "Weekly reporting on what was sent, viewed and answered, followed by adjustments to your approach.",
-  },
+  { title: "Discovery call", text: "Your services, ideal clients, rates and goals." },
+  { title: "Profile review", text: "An honest look at what is working and what is not." },
+  { title: "Strategy", text: "Targets, messaging and how we measure success." },
+  { title: "Daily execution", text: "Proposals or outreach, replies, calls and quotes." },
+  { title: "Weekly tracking", text: "Clear reporting and adjustments as we learn." },
 ];
 
 export type Plan = {
@@ -257,28 +203,29 @@ export const pricing: Record<"upwork" | "linkedin" | "bundle", { label: string; 
     plans: [
       {
         name: "Focus",
-        tagline: "For one freelancer building steady momentum",
+        tagline: "Full business development support for one profile",
         inr: "₹15,000",
         usd: "$450",
         features: [
-          "1 Upwork profile",
-          "Up to 80 tailored proposals / month",
-          "Daily job research and shortlisting",
-          "Client chat and follow-ups",
-          "Weekly performance summary",
-          "Monthly 30-minute strategy call",
+          "1 Upwork profile managed",
+          "Up to 200 tailored proposals / month per profile",
+          "Profile audit and positioning",
+          "Discovery-call scheduling and meetings",
+          "Quotations, budgets and timelines",
+          "Negotiation and closing support",
+          "Weekly report and call",
         ],
         cta: "Start with Focus",
       },
       {
         name: "Growth",
-        tagline: "Full business development support",
+        tagline: "Full business development support for two profiles",
         inr: "₹28,000",
         usd: "$850",
         highlight: true,
         features: [
-          "1 Upwork profile",
-          "Up to 200 tailored proposals / month",
+          "2 Upwork profiles managed",
+          "Up to 200 tailored proposals / month per profile",
           "Profile audit and positioning",
           "Discovery-call scheduling and meetings",
           "Quotations, budgets and timelines",
@@ -290,7 +237,7 @@ export const pricing: Record<"upwork" | "linkedin" | "bundle", { label: string; 
       {
         name: "Agency",
         tagline: "For agencies and teams with several profiles",
-        inr: "From ₹45,000",
+        inr: "From ₹40,000",
         usd: "From $1,500",
         features: [
           "Up to 3 profiles",
@@ -307,35 +254,56 @@ export const pricing: Record<"upwork" | "linkedin" | "bundle", { label: string; 
     label: "LinkedIn",
     plans: [
       {
-        name: "Presence",
-        tagline: "A credible profile and consistent visibility",
+        name: "Solo",
+        tagline: "Full LinkedIn growth for one profile",
         inr: "₹15,000",
         usd: "$500",
         features: [
-          "Profile optimisation (headline, About, Featured)",
-          "Positioning and personal-brand direction",
-          "8 posts / month, planned, drafted and scheduled",
-          "Daily engagement routine",
-          "Monthly report",
+          "1 LinkedIn profile managed",
+          "Daily posting and personal branding",
+          "Profile optimisation (LinkedIn SEO)",
+          "Up to 20 connection requests a day to decision-makers*",
+          "Personalised messages and follow-ups",
+          "Daily comments and reactions on relevant posts",
+          "Relationship building with high-value prospects",
+          "Live daily tracker + monthly report",
         ],
-        cta: "Start with Presence",
+        cta: "Start with Solo",
       },
       {
-        name: "Leads",
-        tagline: "Presence plus structured outreach",
-        inr: "₹30,000",
+        name: "Duo",
+        tagline: "Full LinkedIn growth for two profiles",
+        inr: "₹28,000",
         usd: "$950",
         highlight: true,
         features: [
-          "Profile optimisation and positioning",
-          "4 posts / month",
-          "Audience and prospect research",
-          "Up to ~100 personalised connection requests / week*",
-          "Follow-up sequences and reply handling",
-          "Lead sheet and call booking",
-          "Weekly report",
+          "2 LinkedIn profiles managed",
+          "Daily posting and personal branding",
+          "Profile optimisation (LinkedIn SEO)",
+          "Up to 20 connection requests a day to decision-makers*",
+          "Personalised messages and follow-ups",
+          "Daily comments and reactions on relevant posts",
+          "Relationship building with high-value prospects",
+          "Live daily tracker + monthly report",
         ],
-        cta: "Choose Leads",
+        cta: "Choose Duo",
+      },
+      {
+        name: "Team",
+        tagline: "Full LinkedIn growth for three profiles",
+        inr: "₹40,000",
+        usd: "$1,350",
+        features: [
+          "3 LinkedIn profiles managed",
+          "Daily posting and personal branding",
+          "Profile optimisation (LinkedIn SEO)",
+          "Up to 20 connection requests a day to decision-makers*",
+          "Personalised messages and follow-ups",
+          "Daily comments and reactions on relevant posts",
+          "Relationship building with high-value prospects",
+          "Live daily tracker + monthly report",
+        ],
+        cta: "Choose Team",
       },
     ],
   },
@@ -344,15 +312,15 @@ export const pricing: Record<"upwork" | "linkedin" | "bundle", { label: string; 
     plans: [
       {
         name: "Pipeline Partner",
-        tagline: "Upwork Growth + LinkedIn Leads, one partner",
-        inr: "₹50,000",
-        usd: "$1,450",
+        tagline: "1 Upwork profile + 1 LinkedIn profile, one partner",
+        inr: "₹27,000",
+        usd: "$900",
         highlight: true,
         features: [
-          "Upwork Growth: 1 profile, up to 200 proposals / month",
-          "LinkedIn Leads: profile, posts and outreach",
-          "One shared pipeline and weekly report",
-          "Saves $350 / ₹8,000 a month against buying separately",
+          "Upwork: everything in Focus, up to 200 proposals / month",
+          "LinkedIn: everything in Solo, daily posting and outreach",
+          "One shared pipeline and live daily tracker",
+          "Saves ₹3,000 / $50 a month against buying separately",
         ],
         cta: "Choose Pipeline Partner",
       },
@@ -373,61 +341,45 @@ export const pricing: Record<"upwork" | "linkedin" | "bundle", { label: string; 
 };
 
 export const included = [
-  "Month-to-month. No long lock-in.",
-  "Onboarding and profile review are part of the first month.",
-  "You approve strategy and important messages. I handle the daily work.",
+  "Month-to-month, no lock-in",
+  "Onboarding included",
+  "You approve key decisions",
 ];
 
 export const excluded = [
-  "Upwork Connects, Freelancer/Agency Plus subscriptions and platform fees (paid by you to Upwork)",
-  "LinkedIn Premium or Sales Navigator, if you want it",
-  "Delivering the projects themselves",
-  "Guaranteed wins, replies or leads. Nobody honest can promise those.",
+  "Upwork Connects and platform fees",
+  "LinkedIn Premium",
+  "Delivering the projects",
+  "Guaranteed wins. Nobody honest can promise those.",
 ];
 
 export const faqs = [
   {
     q: "How does your Upwork bidding service work?",
-    a: "We start with a discovery call and a profile review. I then shortlist relevant jobs daily, write a tailored proposal for each, manage replies and follow-ups, and move promising conversations to a call and a quotation. You get a weekly report showing what was sent, viewed and answered.",
+    a: "After a discovery call and profile review, I shortlist relevant jobs daily, write a tailored proposal for each, manage replies and follow-ups, and move good conversations to a call and a quote. You get a weekly report.",
   },
   {
     q: "Do you guarantee project wins?",
-    a: "No. Wins depend on your profile, rates, niche and the client's decision, and anyone guaranteeing them is not being straight with you. What I commit to is consistent, high-quality effort, honest reporting and clear recommendations to improve your results.",
-  },
-  {
-    q: "Do you work with multiple freelancer profiles?",
-    a: "Yes. At SparkBeta Tech I managed about 8 freelancer profiles at once. For agencies and teams I offer multi-profile plans with a shared pipeline.",
-  },
-  {
-    q: "Do you write personalised proposals?",
-    a: "Yes. Every proposal is written for the specific job and client, using your experience, rate and positioning. I work from a tested structure, but the content is never a copy-paste template.",
+    a: "No. Wins depend on your profile, rates, niche and the client's decision. I commit to consistent, high-quality effort, honest reporting and clear recommendations.",
   },
   {
     q: "Do you handle client communication?",
-    a: "Yes. I respond to messages, ask qualifying questions, follow up, schedule calls, join meetings when needed and prepare quotations. You approve the important decisions, such as final pricing and scope.",
+    a: "Yes. I reply to messages, qualify clients, follow up, schedule calls and prepare quotations. You approve the important decisions, like final pricing and scope.",
+  },
+  {
+    q: "Can I hire you for just Upwork or just LinkedIn?",
+    a: "Yes. Each service is available on its own. The combined plan is for people who want both at a lower total price.",
   },
   {
     q: "Can you manage international accounts?",
-    a: "Yes. I work with clients in India, the USA, UK, Canada, Australia and Europe. We agree on overlap hours and how we stay in touch at the start. I use your account through the access method you are comfortable with, and I do not ask you to share anything you should not.",
+    a: "Yes. I work with clients in India, the USA, UK, Canada, Australia and Europe, and we agree on overlap hours at the start.",
   },
   {
     q: "How do you report performance?",
-    a: "A weekly report covering proposals sent, views, replies, calls booked and notes on what to change. I define each metric clearly, so views, replies and wins are never blurred together.",
-  },
-  {
-    q: "What is your monthly pricing?",
-    a: "For international clients, Upwork plans start at $450/month and LinkedIn plans at $500/month. In India, plans start at ₹15,000/month. Full details are in the pricing section above.",
-  },
-  {
-    q: "Can I hire you for LinkedIn management only?",
-    a: "Yes. LinkedIn Presence and LinkedIn Leads are available as standalone services.",
-  },
-  {
-    q: "Can I hire you for Upwork management only?",
-    a: "Yes. Upwork Focus, Growth and Agency plans are standalone. The combined plan is for people who want both channels working together at a lower total price.",
+    a: "A weekly report on proposals sent, views, replies and calls booked, with notes on what to change. Views, replies and wins are always reported separately.",
   },
   {
     q: "Is there a long-term contract?",
-    a: "No. Engagements are month-to-month. I would rather earn your continued business through results and communication.",
+    a: "No. Engagements are month-to-month. I'd rather earn your continued business.",
   },
 ];

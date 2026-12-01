@@ -31,7 +31,7 @@ export default function Pricing() {
         <SectionHeading
           eyebrow="Pricing & packages"
           title="Transparent monthly pricing."
-          text="Fixed monthly retainers with no hidden fees. International prices are in USD, and clients in India pay in rupees."
+          text="Fixed monthly retainers, no hidden fees. USD internationally, rupees in India."
         />
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
@@ -120,34 +120,34 @@ export default function Pricing() {
 
         {tab === "linkedin" && (
           <p className="mt-4 text-sm text-muted">
-            * LinkedIn limits how many connection requests an account can send each week. I stay within those limits to protect your account.
+            * About 20 a day on working days. LinkedIn caps weekly invitations, so I always stay within your account&apos;s limit to keep it safe.
           </p>
         )}
 
-        <div className="mt-12 grid gap-5 md:grid-cols-2">
-          <Reveal className="rounded-2xl border border-line bg-paper p-7">
-            <h3 className="font-display text-xl font-medium">What&apos;s included</h3>
-            <ul className="mt-4 space-y-3">
+        <Reveal className="mt-10 grid gap-6 rounded-2xl border border-line bg-paper p-6 text-[15px] sm:p-7 md:grid-cols-2">
+          <div>
+            <h3 className="font-semibold">Included</h3>
+            <ul className="mt-3 space-y-2">
               {included.map((t) => (
-                <li key={t} className="flex gap-3 text-[15px] leading-snug text-ink-2">
+                <li key={t} className="flex gap-2.5 text-ink-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden />
                   {t}
                 </li>
               ))}
             </ul>
-          </Reveal>
-          <Reveal delay={0.06} className="rounded-2xl border border-line bg-paper p-7">
-            <h3 className="font-display text-xl font-medium">What&apos;s not included</h3>
-            <ul className="mt-4 space-y-3">
+          </div>
+          <div>
+            <h3 className="font-semibold">Not included</h3>
+            <ul className="mt-3 space-y-2">
               {excluded.map((t) => (
-                <li key={t} className="flex gap-3 text-[15px] leading-snug text-ink-2">
+                <li key={t} className="flex gap-2.5 text-ink-2">
                   <X className="mt-0.5 h-4 w-4 shrink-0 text-muted" aria-hidden />
                   {t}
                 </li>
               ))}
             </ul>
-          </Reveal>
-        </div>
+          </div>
+        </Reveal>
 
         <p className="mt-8 text-center text-sm text-muted">
           Not sure which plan fits?{" "}

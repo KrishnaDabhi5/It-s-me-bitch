@@ -8,7 +8,6 @@ import Testimonials from "@/components/Testimonials";
 import Pricing from "@/components/Pricing";
 import About from "@/components/About";
 import Faq from "@/components/Faq";
-import FinalCta from "@/components/FinalCta";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import { faqs, site } from "@/data/site";
@@ -21,7 +20,8 @@ const jsonLd = {
       "@id": `${site.url}/#person`,
       name: site.name,
       url: site.url,
-      jobTitle: "Business Development Partner for Upwork and LinkedIn",
+      jobTitle: "AI Engineer & Business Development Partner for Upwork and LinkedIn",
+      alumniOf: { "@type": "CollegeOrUniversity", name: "SCET Surat" },
       ...(site.email ? { email: site.email } : {}),
       sameAs: [site.linkedin],
       address: { "@type": "PostalAddress", addressLocality: "Surat", addressCountry: "IN" },
@@ -60,7 +60,6 @@ export default function Home() {
         <Testimonials />
         <About />
         <Faq />
-        <FinalCta />
         <Contact />
       </main>
       <Footer />

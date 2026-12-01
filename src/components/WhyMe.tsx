@@ -1,5 +1,18 @@
-import { Brain, FileText, Handshake, MessageSquare, Repeat, ShieldCheck, type LucideIcon } from "lucide-react";
-import { strengths, comparison } from "@/data/site";
+import {
+  Brain,
+  Cpu,
+  FileText,
+  GraduationCap,
+  Handshake,
+  Languages,
+  MessageSquare,
+  Repeat,
+  ShieldCheck,
+  Sparkles,
+  Zap,
+  type LucideIcon,
+} from "lucide-react";
+import { strengths, comparison, aiEdge } from "@/data/site";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 
@@ -10,6 +23,10 @@ const icons: Record<string, LucideIcon> = {
   handshake: Handshake,
   repeat: Repeat,
   file: FileText,
+  zap: Zap,
+  cpu: Cpu,
+  sparkles: Sparkles,
+  languages: Languages,
 };
 
 export default function WhyMe() {
@@ -19,10 +36,40 @@ export default function WhyMe() {
         <SectionHeading
           eyebrow="Why work with me"
           title="Winning clients is a conversation, not a form submission."
-          text="My strength is not typing proposals faster. It is understanding what a client really needs and guiding the conversation to a confident yes."
+          text="My strength isn't typing proposals faster. It's understanding what a client needs and guiding them to a confident yes."
         />
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <Reveal className="mt-12 rounded-3xl bg-ink p-6 text-paper sm:p-10">
+          <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8fd1b5]">The AI advantage</p>
+              <h3 className="font-display mt-3 text-2xl font-medium leading-[1.15] sm:text-3xl">
+                An AI engineer running your business development.
+              </h3>
+            </div>
+            <p className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border border-paper/20 px-4 py-2 text-sm text-paper/85 md:self-auto">
+              <GraduationCap className="h-4 w-4 text-[#8fd1b5]" aria-hidden />
+              {aiEdge.credential}
+            </p>
+          </div>
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {aiEdge.points.map((pt) => {
+              const Icon = icons[pt.icon];
+              return (
+                <div key={pt.title}>
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-paper/10 text-[#8fd1b5]">
+                    <Icon className="h-5 w-5" aria-hidden />
+                  </span>
+                  <h4 className="mt-4 font-medium">{pt.title}</h4>
+                  <p className="mt-1.5 text-sm leading-relaxed text-paper/70">{pt.text}</p>
+                </div>
+              );
+            })}
+          </div>
+          <p className="mt-8 border-t border-paper/15 pt-5 text-sm text-paper/70">{aiEdge.note}</p>
+        </Reveal>
+
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {strengths.map((s, i) => {
             const Icon = icons[s.icon];
             return (
@@ -39,7 +86,7 @@ export default function WhyMe() {
           })}
         </div>
 
-        <Reveal className="mt-16 overflow-hidden rounded-2xl border border-line bg-paper">
+        <Reveal className="mt-10 overflow-hidden rounded-2xl border border-line bg-paper">
           <div className="hidden grid-cols-[0.8fr_1fr_1.2fr] bg-paper-2 px-6 py-3 text-xs font-semibold uppercase tracking-wider text-muted md:grid">
             <span />
             <span>Typical bidding service</span>

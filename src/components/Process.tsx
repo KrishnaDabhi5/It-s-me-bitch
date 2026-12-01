@@ -9,7 +9,7 @@ export default function Process() {
         <SectionHeading
           eyebrow="How we work"
           title="A simple process you can follow."
-          text="Five clear steps from first conversation to ongoing optimisation."
+          text="Five steps from first call to steady results."
         />
         <ol className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-5">
           {steps.map((p, i) => (

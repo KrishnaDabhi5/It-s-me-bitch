@@ -33,7 +33,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-line bg-white/60 px-3.5 py-1.5 text-[13px] text-ink-2"
           >
             <BadgeCheck className="h-4 w-4 text-accent" aria-hidden />
-            Ex-Business Development Executive, SparkBeta Tech · 8 freelancer profiles managed
+            AI engineer · B.Tech in AI & Data Science · 8 freelancer profiles managed
           </motion.div>
 
           <motion.h1
@@ -51,7 +51,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 max-w-xl text-lg leading-relaxed text-ink-2"
           >
-            I&apos;m Krishna Dabhi, a business development partner for freelancers, agencies and founders. I handle the
+            I&apos;m Krishna Dabhi, an AI engineer and business development partner for freelancers, agencies and founders. I handle the
             research, proposals, outreach, follow-ups and negotiation, so you can spend your time on the work you&apos;re
             best at.
           </motion.p>

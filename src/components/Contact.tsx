@@ -73,7 +73,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="pb-20 sm:pb-28">
+    <section id="contact" className="py-20 sm:py-28">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.85fr_1.15fr]">
         <div>
           <SectionHeading

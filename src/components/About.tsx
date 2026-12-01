@@ -5,6 +5,7 @@ import Button from "./Button";
 import { site } from "@/data/site";
 
 const facts = [
+  ["Education", "B.Tech, Artificial Intelligence & Data Science, SCET Surat"],
   ["Background", "Business Development Executive, SparkBeta Tech, Surat"],
   ["Experience", "Bidding, lead generation and deal conversion across about 8 freelancer profiles"],
   ["Now", "Independent, working directly with 2 Upwork clients"],
@@ -41,24 +42,16 @@ export default function About() {
           <SectionHeading eyebrow="About me" title="I learned business development where the pressure is real." />
           <Reveal delay={0.05} className="mt-6 space-y-5 text-[17px] leading-relaxed text-ink-2">
             <p>
-              I&apos;m Krishna Dabhi, based in Surat, India. I started my career as a Business Development Executive at
-              SparkBeta Tech, where I managed around eight freelancer profiles at the same time. My days were spent
-              researching opportunities, writing proposals, talking to clients, following up, preparing quotations and
-              working to turn conversations into signed projects.
+              I&apos;m Krishna Dabhi, an AI engineer based in Surat, India, with a B.Tech in AI &amp; Data Science from
+              SCET. As a Business Development Executive at SparkBeta Tech I
+              managed around eight freelancer profiles at once: researching jobs, writing proposals, talking to clients,
+              following up and turning conversations into signed projects.
             </p>
             <p>
-              That job taught me something no template can: winning work is rarely about the proposal alone. It is about
-              understanding what the client is really worried about, answering it clearly, and staying helpful until they
-              feel confident saying yes. Communication, negotiation and relationship building are where I am strongest.
-            </p>
-            <p>
-              Today I work independently with freelancers, agencies and founders, and I currently support two Upwork clients
-              directly. I bring the same discipline to LinkedIn, helping professionals present themselves clearly and start
-              relevant conversations with the right people.
-            </p>
-            <p>
-              I don&apos;t promise guaranteed wins. I promise consistent effort, plain-spoken reporting and a partner who
-              cares about your pipeline as much as you do.
+              That taught me winning work is rarely about the proposal alone. It&apos;s about understanding what the client
+              is worried about and staying helpful until they&apos;re confident saying yes. Today I combine that with my AI background, using
+              AI to work faster and smarter, for freelancers, agencies and founders on Upwork and LinkedIn. No guaranteed wins, just consistent effort and honest
+              reporting.
             </p>
           </Reveal>
           <Reveal delay={0.1} className="mt-8 flex flex-col gap-3 sm:flex-row">

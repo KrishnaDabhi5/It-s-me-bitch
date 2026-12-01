@@ -7,7 +7,7 @@ import MotionProvider from "@/components/MotionProvider";
 
 const title = "Krishna Dabhi | Upwork Bidding & LinkedIn Management for Freelancers and Agencies";
 const description =
-  "Business development partner for freelancers, agencies and founders. Upwork bidding and account management, plus LinkedIn profile management and lead generation. Honest reporting, no guarantees you can't trust.";
+  "AI engineer and business development partner for freelancers, agencies and founders. Upwork bidding and account management, plus LinkedIn profile management and lead generation. Honest reporting, no guarantees you can't trust.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -20,6 +20,8 @@ export const metadata: Metadata = {
     "LinkedIn profile management",
     "LinkedIn lead generation",
     "business development for freelancers",
+    "AI engineer business development",
+    "AI-powered Upwork bidding",
     "Krishna Dabhi",
   ],
   authors: [{ name: site.name, url: site.linkedin }],
