@@ -3,6 +3,7 @@ import "@fontsource-variable/inter";
 import "@fontsource-variable/fraunces";
 import "./globals.css";
 import { site } from "@/data/site";
+import MotionProvider from "@/components/MotionProvider";
 
 const title = "Krishna Dabhi | Upwork Bidding & LinkedIn Management for Freelancers and Agencies";
 const description =
@@ -51,7 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );

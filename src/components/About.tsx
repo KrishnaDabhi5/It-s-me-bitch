@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 import Button from "./Button";
@@ -15,11 +16,17 @@ export default function About() {
     <section id="about" className="py-20 sm:py-28">
       <div className="mx-auto grid max-w-6xl gap-14 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr]">
         <Reveal>
-          <div className="lg:sticky lg:top-28">
-            <div className="flex aspect-[4/3] items-center justify-center rounded-3xl bg-ink lg:aspect-square">
-              <span className="font-display text-7xl font-medium text-paper sm:text-8xl">KD</span>
+          <div className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-start lg:sticky lg:top-28 lg:block">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-3xl bg-ink">
+              <Image
+                src="/krishna-dabhi.png"
+                alt="Portrait of Krishna Dabhi"
+                fill
+                sizes="(min-width: 1024px) 420px, (min-width: 768px) 45vw, 100vw"
+                className="object-cover object-[center_25%]"
+              />
             </div>
-            <dl className="mt-6 divide-y divide-line rounded-2xl border border-line bg-white">
+            <dl className="divide-y lg:mt-6 divide-line rounded-2xl border border-line bg-white">
               {facts.map(([k, v]) => (
                 <div key={k} className="grid grid-cols-[6.5rem_1fr] gap-3 px-5 py-3.5 text-sm">
                   <dt className="text-muted">{k}</dt>

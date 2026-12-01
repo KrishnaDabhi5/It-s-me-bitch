@@ -35,12 +35,12 @@ export default function Pricing() {
         />
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <div role="tablist" aria-label="Service" className="inline-flex rounded-full border border-line bg-paper p-1">
+          <div role="group" aria-label="Service" className="inline-flex rounded-full border border-line bg-paper p-1">
             {(Object.keys(pricing) as Tab[]).map((k) => (
               <button
                 key={k}
-                role="tab"
-                aria-selected={tab === k}
+                type="button"
+                aria-pressed={tab === k}
                 onClick={() => setTab(k)}
                 className={`rounded-full px-4 py-2 text-sm font-medium transition-colors sm:px-5 ${
                   tab === k ? "bg-ink text-paper" : "text-ink-2 hover:text-ink"
@@ -60,6 +60,7 @@ export default function Pricing() {
             ).map(([k, label]) => (
               <button
                 key={k}
+                type="button"
                 aria-pressed={currency === k}
                 onClick={() => setCurrency(k)}
                 className={`rounded-full px-4 py-2 text-sm font-medium transition-colors ${

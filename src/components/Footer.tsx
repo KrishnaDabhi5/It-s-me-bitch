@@ -8,13 +8,13 @@ export default function Footer() {
           <p className="font-display text-lg font-medium">{site.name}</p>
           <p className="mt-1 text-sm text-muted">Upwork bidding &amp; LinkedIn management · {site.location}</p>
         </div>
-        <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-2">
+        <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-1 text-sm text-ink-2">
           {nav.map((n) => (
-            <a key={n.href} href={n.href} className="hover:text-ink">
+            <a key={n.href} href={n.href} className="inline-block py-2 hover:text-ink">
               {n.label}
             </a>
           ))}
-          <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-ink">
+          <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="inline-block py-2 hover:text-ink">
             LinkedIn
           </a>
         </nav>

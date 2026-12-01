@@ -40,7 +40,7 @@ export default function Header() {
 
         <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
           {nav.map((n) => (
-            <a key={n.href} href={n.href} className="text-sm text-ink-2 transition-colors hover:text-ink">
+            <a key={n.href} href={n.href} className="py-2 text-sm text-ink-2 transition-colors hover:text-ink">
               {n.label}
             </a>
           ))}
