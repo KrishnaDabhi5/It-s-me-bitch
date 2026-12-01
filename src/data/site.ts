@@ -7,6 +7,7 @@ export const site = {
   whatsappNumber: "917201088193",
   linkedin: "https://www.linkedin.com/in/krishna-dabhi-b35259251/",
   location: "Surat, India",
+  calendly: "https://calendly.com/krishnadabhi59/30min",
   web3formsKey: process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? "",
 };
 

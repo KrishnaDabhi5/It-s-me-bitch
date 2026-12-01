@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Mail, MessageCircle, Loader2, CheckCircle2, AlertCircle } from "lucide-react";
+import { CalendarCheck, Mail, MessageCircle, Loader2, CheckCircle2, AlertCircle } from "lucide-react";
 import { site, whatsappLink } from "@/data/site";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
@@ -78,6 +78,7 @@ export default function Contact() {
           />
           <Reveal delay={0.05} className="mt-8 space-y-3">
             {[
+              { icon: CalendarCheck, label: "Book a call", value: "Free 30-minute intro call", href: site.calendly, ext: true },
               { icon: Mail, label: "Email", value: site.email, href: `mailto:${site.email}` },
               { icon: MessageCircle, label: "WhatsApp", value: site.whatsappDisplay, href: whatsappLink(), ext: true },
               { icon: Linkedin, label: "LinkedIn", value: "Krishna Dabhi", href: site.linkedin, ext: true },

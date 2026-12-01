@@ -4,6 +4,7 @@ import Metrics from "@/components/Metrics";
 import Services from "@/components/Services";
 import WhyMe from "@/components/WhyMe";
 import Process from "@/components/Process";
+import Testimonials from "@/components/Testimonials";
 import Pricing from "@/components/Pricing";
 import About from "@/components/About";
 import Faq from "@/components/Faq";
@@ -56,6 +57,7 @@ export default function Home() {
         <WhyMe />
         <Process />
         <Pricing />
+        <Testimonials />
         <About />
         <Faq />
         <FinalCta />

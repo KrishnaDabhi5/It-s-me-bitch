@@ -1,6 +1,6 @@
 import Reveal from "./Reveal";
 import Button from "./Button";
-import { whatsappLink } from "@/data/site";
+import { site } from "@/data/site";
 
 export default function FinalCta() {
   return (
@@ -14,16 +14,14 @@ export default function FinalCta() {
           whether and how I can help.
         </p>
         <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <Button href="#contact" variant="light">
-            Discuss your requirements
+          <Button href={site.calendly} external variant="light">
+            Book a free 30-minute call
           </Button>
           <a
-            href={whatsappLink()}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
             className="rounded-full border border-paper/30 px-6 py-3 text-[15px] font-medium transition-colors hover:bg-paper/10"
           >
-            Message on WhatsApp
+            Send a message
           </a>
         </div>
       </Reveal>

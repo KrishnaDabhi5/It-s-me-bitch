@@ -56,8 +56,8 @@ export default function About() {
           </Reveal>
           <Reveal delay={0.1} className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button href="#contact">Let&apos;s Work Together</Button>
-            <Button href={site.linkedin} external variant="secondary" arrow={false}>
-              View my LinkedIn
+            <Button href={site.calendly} external variant="secondary" arrow={false}>
+              Book a call
             </Button>
           </Reveal>
         </div>

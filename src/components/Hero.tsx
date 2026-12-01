@@ -66,7 +66,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.45 }}
             className="mt-9 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-2"
           >
-            {["Upwork from $450/mo · ₹15,000/mo in India", "Month-to-month", "Honest reporting, no guaranteed wins"].map((t) => (
+            {["Upwork from $450/mo · ₹15,000/mo in India", "Free 30-minute intro call", "Honest reporting, no guaranteed wins"].map((t) => (
               <li key={t} className="flex items-center gap-2">
                 <Check className="h-4 w-4 text-accent" aria-hidden />
                 {t}
